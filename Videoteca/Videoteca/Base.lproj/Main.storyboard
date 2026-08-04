@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="L8L-Pv-gxY">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Videoteca" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="VIDEOTECA" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GwY-K3-54r">
+                                <rect key="frame" x="150.66666666666666" y="182" width="92" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="3dP-Iz-Bkl">
+                                <rect key="frame" x="0.0" y="213" width="393" height="571"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="cell" id="EA4-up-BV3">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="51"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="EA4-up-BV3" id="Eog-ce-gQQ">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="51"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="QqK-gl-pOS"/>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="bCL-rZ-s3D"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="GwY-K3-54r" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="38S-AC-kAS"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="3dP-Iz-Bkl" secondAttribute="trailing" id="Adg-iE-efz"/>
+                            <constraint firstItem="GwY-K3-54r" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="10" id="C6U-8o-Obu"/>
+                            <constraint firstItem="3dP-Iz-Bkl" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="Jos-vu-5HC"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="3dP-Iz-Bkl" secondAttribute="bottom" id="ZPM-hK-er9"/>
+                            <constraint firstItem="3dP-Iz-Bkl" firstAttribute="top" secondItem="GwY-K3-54r" secondAttribute="bottom" constant="10" id="bJC-HA-hh1"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="XpD-Bh-NuT"/>
+                    <connections>
+                        <outlet property="tableView" destination="3dP-Iz-Bkl" id="IiT-up-7Qs"/>
+                        <outlet property="videotecaLbl" destination="GwY-K3-54r" id="lFK-a4-4IF"/>
+                        <segue destination="SVG-qW-C64" kind="show" identifier="toDetail" id="J1X-kO-dha"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1066.4122137404579" y="130.98591549295776"/>
+        </scene>
+        <!--Detail View Controller-->
+        <scene sceneID="ghn-on-7iD">
+            <objects>
+                <viewController id="SVG-qW-C64" customClass="DetailViewController" customModule="Videoteca" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="9Oa-bC-Zn7">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="0pA-BH-F1X">
+                                <rect key="frame" x="30" y="182" width="333" height="248"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="248" id="7gn-pB-q5T"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Titolo" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Zs4-Bf-8CM">
+                                <rect key="frame" x="30" y="440" width="333" height="20.333333333333314"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="dvr-Rg-NJ9">
+                                <rect key="frame" x="30" y="500.33333333333331" width="333" height="56.666666666666686"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="220" translatesAutoresizingMaskIntoConstraints="NO" id="7Eo-PM-eij">
+                                        <rect key="frame" x="0.0" y="0.0" width="306.33333333333331" height="20.333333333333332"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Genere" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qlp-BP-47c">
+                                                <rect key="frame" x="0.0" y="0.0" width="55.666666666666664" height="20.333333333333332"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Like" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kqu-Yx-arc">
+                                                <rect key="frame" x="275.66666666666669" y="0.0" width="30.666666666666686" height="20.333333333333332"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Anno" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sh8-Sj-VaY">
+                                        <rect key="frame" x="0.0" y="36.333333333333314" width="39.666666666666664" height="20.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="yKE-FE-Zyh"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Zs4-Bf-8CM" firstAttribute="leading" secondItem="yKE-FE-Zyh" secondAttribute="leading" constant="30" id="9He-Y4-CIb"/>
+                            <constraint firstItem="Zs4-Bf-8CM" firstAttribute="top" secondItem="0pA-BH-F1X" secondAttribute="bottom" constant="10" id="Cyj-zt-jWd"/>
+                            <constraint firstItem="dvr-Rg-NJ9" firstAttribute="leading" secondItem="yKE-FE-Zyh" secondAttribute="leading" constant="30" id="F0M-ky-q1P"/>
+                            <constraint firstItem="yKE-FE-Zyh" firstAttribute="trailing" secondItem="0pA-BH-F1X" secondAttribute="trailing" constant="30" id="Q66-MC-WXh"/>
+                            <constraint firstItem="yKE-FE-Zyh" firstAttribute="trailing" secondItem="dvr-Rg-NJ9" secondAttribute="trailing" constant="30" id="RQ6-2o-GPe"/>
+                            <constraint firstItem="dvr-Rg-NJ9" firstAttribute="top" secondItem="Zs4-Bf-8CM" secondAttribute="bottom" constant="40" id="WMn-cB-SIm"/>
+                            <constraint firstItem="0pA-BH-F1X" firstAttribute="top" secondItem="yKE-FE-Zyh" secondAttribute="top" constant="10" id="q0g-9y-J9M"/>
+                            <constraint firstItem="yKE-FE-Zyh" firstAttribute="trailing" secondItem="Zs4-Bf-8CM" secondAttribute="trailing" constant="30" id="qHs-g6-5vR"/>
+                            <constraint firstItem="0pA-BH-F1X" firstAttribute="leading" secondItem="yKE-FE-Zyh" secondAttribute="leading" constant="30" id="xH2-ZC-xrm"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Jjv-0G-ufo"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MiZ-kV-cLs" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2052.6717557251909" y="112.67605633802818"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="ipc-RZ-335">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="L8L-Pv-gxY" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="9GL-DP-UOW">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="Qnb-dM-i45"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="s2d-W0-6bY" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139.69465648854961" y="130.98591549295776"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
